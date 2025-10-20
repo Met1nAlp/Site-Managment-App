@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "322324920635",
+    "firebase_url": "https://sitemanagment-d38da-default-rtdb.firebaseio.com",
+    "project_id": "sitemanagment-d38da",
+    "storage_bucket": "sitemanagment-d38da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322324920635:android:4cc56705341572041c1f1e",
+        "android_client_info": {
+          "package_name": "com.example.yonetim"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN2g7fiwcaUKqHs6GQQc9c7pUZMFzdbUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
